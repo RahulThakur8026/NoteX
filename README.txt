@@ -47,25 +47,17 @@ Before running the project, make sure you have:
 ### Installation
 
 1. Clone the repository:
-
 ```bash
 git clone YOUR_REPOSITORY_URL
 ```
-
 2. Navigate to the project directory:
-
 ```bash
 cd NoteX
 ```
-
 3. Open `CMakeLists.txt` in Qt Creator.
-
 4. Select the **Desktop Qt 6 MinGW 64-bit** kit.
-
 5. Configure and build the project.
-
 6. Run the application.
-
 ## 💻 Development
 
 NoteX was developed using Qt Widgets and C++. The project uses Qt's `QMainWindow` architecture and a `.ui` file for interface design.
@@ -80,10 +72,7 @@ The application name and organization settings are configured through Qt applica
 - Gain practical experience with application structure and project management.
 - Build a foundation for developing more advanced desktop applications.
 
-## 👨‍💻 Developer
-
+## 👨‍💻 Developer : 
 Developed as a personal C++ desktop application project.
-
----
 
 **NoteX | Built with C++ and Qt 6 ❤️**
